@@ -1,7 +1,7 @@
 body {
   margin: 0;
   font-family: "Segoe UI", sans-serif;
-  background: linear-gradient(to right, #2a0f1b, #3b1e2f);
+  background: linear-gradient(to right, #2a0f22, #1e293b);
   color: white;
 }
 
@@ -22,7 +22,7 @@ body {
 }
 
 .header p {
-  color: #b894b0;
+  color: #b894b1;
 }
 
 /* CARDS */
@@ -33,7 +33,7 @@ body {
 }
 
 .card {
-  background: #3b1e33;
+  background: #3b1e34;
   padding: 20px;
   border-radius: 15px;
   text-align: center;
@@ -48,7 +48,7 @@ body {
 .card p {
   font-size: 24px;
   font-weight: bold;
-  color: #38bdf8;
+  color: #f838cb;
 }
 
 .card:hover {
@@ -65,7 +65,7 @@ body {
 }
 
 .box {
-  background: #3b1e37;
+  background: #1e293b;
   padding: 20px;
   border-radius: 15px;
   box-shadow: 0 5px 15px rgba(0,0,0,0.3);

@@ -13,7 +13,7 @@ function App() {
 
         <div className="card">
           <h3>📊 GPA</h3>
-          <p>7.4</p>
+          <p>3.8</p>
         </div>
 
         <div className="card">
@@ -23,7 +23,7 @@ function App() {
 
         <div className="card">
           <h3>📚 Assignments</h3>
-          <p>4 Pending</p>
+          <p>5 Pending</p>
         </div>
 
         <div className="card">
@@ -47,7 +47,7 @@ function App() {
         <div className="box">
           <h2>📖 Courses</h2>
           <ul>
-            <li>Data Structures And Algorithms</li>
+            <li>Data Structures</li>
             <li>Operating Systems</li>
             <li>DBMS</li>
             <li>Computer Networks</li>
