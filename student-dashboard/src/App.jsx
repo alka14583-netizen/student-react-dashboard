@@ -47,7 +47,7 @@ function App() {
         <div className="box">
           <h2>📖 Courses</h2>
           <ul>
-            <li>Data Structures</li>
+            <li>Data Structures And Algorithms</li>
             <li>Operating Systems</li>
             <li>DBMS</li>
             <li>Computer Networks</li>
